@@ -529,9 +529,17 @@ ol {
   font-size: 1.25rem;
 }
 
-.media-card video {
+.media-card video,
+.media-card iframe {
   border-radius: 18px;
   background: #000;
+}
+
+.media-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
 }
 
 .site-footer {

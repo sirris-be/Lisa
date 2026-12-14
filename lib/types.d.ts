@@ -19,6 +19,7 @@ export type Remote = {
 export type Recording = {
   title: string;
   url: string;
+  embed_url?: string;
 };
 
 // @TJS-pattern ^\d{4}-\d{2}-\d{2}$

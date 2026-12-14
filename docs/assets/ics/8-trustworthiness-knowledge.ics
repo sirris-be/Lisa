@@ -6,10 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8-trustworthiness-knowledge@lisa-ai.be
 SUMMARY:AI Trustworthiness Playbook and Knowledge for Agents
-DTSTAMP:20261214T125834Z
+DTSTAMP:20261214T132707Z
 DTSTART;TZID=Europe/Brussels:20261124T130000
 DTEND;TZID=Europe/Brussels:20261124T140000
-LOCATION:https://youtu.be/POSl6xAUtg4
 URL:https://lisa-ai.be/events/8-trustworthiness-knowledge.html
 END:VEVENT
 END:VCALENDAR
