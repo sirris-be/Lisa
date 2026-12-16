@@ -30,3 +30,7 @@
   title: Semantic Context for Agents Using Ontologies
   author: LISA Online Webinar
   summary: Carlos Noguera introduces OWL ontologies as an expressive way to model knowledge graphs and demonstrates how ontology-augmented graphs and reasoning engines can provide rich semantic context to conversational agents.
+- link: https://lisa.pieterp.be/2026-12-14-LLM_Security.mp4
+  title: "LLM Safety and Security: an Unfinished Arms Race?"
+  author: LISA Online Webinar
+  summary: Tim Van hamme and Kobe Sauwens discuss the limits of guardrails, automated red teaming, and security benchmarks, and how to identify overlooked injection risks before deployment and at runtime.
